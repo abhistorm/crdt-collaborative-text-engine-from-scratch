@@ -1,0 +1,3 @@
+# Engine itself is standard-library only.
+# matplotlib is only needed to regenerate benchmark charts.
+matplotlib>=3.5
